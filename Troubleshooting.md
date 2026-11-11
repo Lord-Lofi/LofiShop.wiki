@@ -16,9 +16,11 @@ Vault cannot find an economy plugin. Ensure EssentialsX (or another Vault-compat
 
 This is a known issue caused by plugin load order or an inventory registration conflict. Run `/lofishop reload` to re-register all menus. If it persists, check for conflicting plugins that intercept `InventoryClickEvent`.
 
-## Chat doesn't open when the creator asks for text input
+## The shop creator's input window doesn't appear
 
-Some server configurations prevent the chat packet from opening automatically. Press **T** to open chat manually, then type your input. The prompt remains active until you type a valid response or `cancel`.
+Input windows need Paper 26.3 and a matching game client. If a player connects with an older client through ViaVersion/ViaBackwards, the window may not display. Use a current client when editing shops.
+
+If the window was left open for more than 15 minutes, its buttons stop responding. Close it by reconnecting, or reopen the editor with the creator wand.
 
 ## Custom item not matching when selling
 

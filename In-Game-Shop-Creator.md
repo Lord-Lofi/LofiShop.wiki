@@ -33,11 +33,11 @@ A 54-slot GUI opens with the following layout:
 
 | Slot | Item | Action |
 |---|---|---|
-| 0 | Name tag | Click → type new shop name in chat |
-| 1 | Paper | Click → type custom shop ID in chat |
-| 2 | Comparator | Click → type number of rows (1–6) |
+| 0 | Name tag | Click → enter the shop name in an [input window](#input-windows) |
+| 1 | Paper | Click → enter a custom shop ID in an input window |
+| 2 | Comparator | Click → cycle the number of rows (1 → 6) |
 | 3 | Beacon | Click → toggle Admin Shop on/off |
-| 4 | Glass pane | Click → type filler material name |
+| 4 | Glass pane | Click → cycle the filler colour |
 | 8 | Barrier | Cancel and discard session |
 | 9–44 | Products | Left-click to edit, Shift-click to remove |
 | First empty slot | Lime glass pane | Click to add a new product |
@@ -48,7 +48,7 @@ A 54-slot GUI opens with the following layout:
 **Tips:**
 - The shop ID auto-derives from the name (lowercase, spaces → underscores). Override it by clicking the Paper slot.
 - The Save button is red when required fields are missing, green when the shop is ready.
-- Type `cancel` at any chat prompt to abort and return to the GUI.
+- Click **Cancel** in any input window to go back without changing anything.
 
 ## Product Editor
 
@@ -63,16 +63,27 @@ Clicking a product (or the green "add" slot) opens the 27-slot product editor:
 | Slot | Item | Action |
 |---|---|---|
 | 13 | Your item / green glass | Click an item in your **bottom inventory** to set it |
-| 0 | Gold Ingot | Click → type buy price (`none` to disable) |
-| 1 | Iron Ingot | Click → type sell price (`none` to disable) |
-| 2 | Comparator | Click → type default amount per click |
-| 3 | Ladder | Click → type buy tiers, comma-separated (e.g. `1,8,16,64`) or `none` |
-| 4 | Hopper | Click → type sell tiers, comma-separated or `none` |
-| 5 | Barrier | Click → type personal buy limit per reset period (`-1` = unlimited) |
-| 6 | Barrier | Click → type personal sell limit per reset period (`-1` = unlimited) |
+| 0 | Gold Ingot | Click → enter the buy price (leave empty to disable buying) |
+| 1 | Iron Ingot | Click → enter the sell price (leave empty to disable selling) |
+| 2 | Comparator | Click → enter the default amount per click |
+| 3 | Ladder | Click → enter buy tiers, comma-separated (e.g. `1,8,16,64`), or leave empty to clear |
+| 4 | Hopper | Click → enter sell tiers, comma-separated, or leave empty to clear |
+| 5 | Barrier | Click → enter the personal buy limit per reset period (`-1` = unlimited) |
+| 6 | Barrier | Click → enter the personal sell limit per reset period (`-1` = unlimited) |
 | 7 | Clock | Click → cycle reset type: NEVER → DAILY → WEEKLY |
 | 18 | Left arrow | Back to main editor |
 | 26 | Lime/Red wool | Save product (green when item + at least one price are set) |
+
+## Input Windows
+
+Whenever the creator needs a value (a name, ID, price, amount, tiers or limit), it opens a pop-up window instead of asking in chat:
+
+- The text box is **pre-filled with the current value**, so you can edit it rather than retype it.
+- **Save** applies the value and returns you to the editor.
+- **Cancel** returns you to the editor without changing anything.
+- If the value isn't valid (for example, letters in a price), the window opens again with a red message explaining what's wrong, keeping what you typed.
+- For prices and tiers, **an empty box means "none"**. Typing `none` also works.
+- `Esc` doesn't close these windows. Use Save or Cancel, so you always land back in the editor.
 
 ## Setting an Item
 

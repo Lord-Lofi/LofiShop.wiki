@@ -107,7 +107,7 @@ products:
       cron: "0 0 * * MON"
     actions:
       buy:
-        - "[sound] ENTITY_EXPERIENCE_ORB_PICKUP"
+        - "[sound] entity.experience_orb.pickup"
       sell:
         - "[message] <green>Thanks for selling!"
     conditions:
@@ -176,7 +176,7 @@ Actions run after a successful buy or sell. Multiple actions can be listed and a
 | `[message] <green>Hello!` | Sends a chat message to the buyer/seller |
 | `[actionbar] <yellow>Sold!` | Displays an action bar |
 | `[title] Title\|Subtitle` | Shows a title/subtitle screen |
-| `[sound] ENTITY_EXPERIENCE_ORB_PICKUP` | Plays a sound at the player's location |
+| `[sound] entity.experience_orb.pickup` | Plays a sound at the player's location. Accepts sound keys (including custom resource-pack sounds like `myserver:shop.buy`) or old-style names like `ENTITY_EXPERIENCE_ORB_PICKUP` |
 | `[command] fly {player}` | Runs a command as the player |
 | `[console] give {player} diamond 1` | Runs a command from console |
 

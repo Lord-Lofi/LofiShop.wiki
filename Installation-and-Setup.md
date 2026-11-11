@@ -4,11 +4,14 @@
 
 | Dependency | Role | Required? |
 |---|---|---|
-| [Paper](https://papermc.io) 1.21.x | Server software | Yes |
+| [Paper](https://papermc.io) 26.3 | Server software (needs Java 25) | Yes |
 | [Vault](https://www.spigotmc.org/resources/vault.34315/) | Economy abstraction layer | Yes |
 | [EssentialsX](https://essentialsx.net) | Economy provider | Yes (or another Vault economy plugin) |
 | [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) | `%lofishop_*%` placeholders | No |
 | [LuckPerms](https://luckperms.net) | Fine-grained permissions | No (any permissions plugin works) |
+| [LofiBox](https://github.com/Lord-Lofi/LofiBox) 1.6.0+ | Integration with LofiBox | No |
+
+> **Upgrading from 1.0.x:** LofiShop 1.1.0 requires Paper 26.3. Older Minecraft versions are no longer supported; stay on 1.0.5 for Paper 1.21.
 
 ## Installation Steps
 

@@ -17,7 +17,7 @@ Welcome to the LofiShop documentation. Use the sidebar to navigate between secti
 
 ---
 
-**Plugin version:** 1.1.0  
-**Server version:** Paper 26.3 (Java 25)  
+**Plugin version:** 1.2.0  
+**Server version:** Paper 26.4 (Java 25)  
 **Required:** Vault + an economy plugin (EssentialsX recommended)  
 **Optional:** PlaceholderAPI, LuckPerms

@@ -18,7 +18,7 @@ This is a known issue caused by plugin load order or an inventory registration c
 
 ## The shop creator's input window doesn't appear
 
-Input windows need Paper 26.3 and a matching game client. If a player connects with an older client through ViaVersion/ViaBackwards, the window may not display. Use a current client when editing shops.
+Input windows need Paper 26.4 and a matching game client. If a player connects with an older client through ViaVersion/ViaBackwards, the window may not display. Use a current client when editing shops.
 
 If the window was left open for more than 15 minutes, its buttons stop responding. Close it by reconnecting, or reopen the editor with the creator wand.
 
